@@ -21,11 +21,11 @@ describe("filtros de período das solicitações", () => {
   it("agrupa por dia e exclui solicitações fora das datas escolhidas", () => {
     const resultado = obterSolicitacoesPorDia(
       [
-        { id: 1, dataCriacao: "2026-11-22T23:59:59Z" },
-        { id: 2, dataCriacao: "2026-11-23T00:00:00Z" },
-        { id: 3, dataCriacao: "2026-11-23T18:00:00Z" },
-        { id: 4, dataCriacao: "2026-11-29T23:59:59Z" },
-        { id: 5, dataCriacao: "2026-11-30T00:00:00Z" },
+        { dataCriacao: "2026-11-22T23:59:59Z" },
+        { dataCriacao: "2026-11-23T00:00:00Z" },
+        { dataCriacao: "2026-11-23T18:00:00Z" },
+        { dataCriacao: "2026-11-29T23:59:59Z" },
+        { dataCriacao: "2026-11-30T00:00:00Z" },
       ],
       { inicio: "2026-11-23", fim: "2026-11-29" },
     );

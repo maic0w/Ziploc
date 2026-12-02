@@ -49,7 +49,7 @@ export function obterPeriodoPredefinido(
 }
 
 export function obterSolicitacoesPorDia(
-  solicitacoes: readonly SolicitacaoResumo[],
+  solicitacoes: readonly Pick<SolicitacaoResumo, "dataCriacao">[],
   periodo: Periodo,
 ): SolicitacoesPorDia[] {
   const inicio = Date.parse(`${periodo.inicio}T00:00:00Z`);
